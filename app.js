@@ -121,7 +121,7 @@ function dualDemo(t){
       b.hold({x:a.x+s*a.gap*(1-.91*ease)*Math.cos(ang),y:a.y+s*a.r*1.19*(1-.91*ease)*Math.sin(ang)},t);
     });
     lab.contact(t,true)
-  }else if(lab.phase==='pair')lab.fuse(t);
+  }else if(age<3360&&lab.phase==='pair')lab.fuse(t);
   if(age>3360&&lab.phase==='fused')lab.blast(t);
   if(age>6000&&lab.phase==='pair'){demoAt=null;lab.needSeparate=false}
 }
